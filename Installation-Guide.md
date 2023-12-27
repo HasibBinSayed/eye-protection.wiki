@@ -1,18 +1,30 @@
-# MP3 Playback Program Setup Guide
+## Installation
 
-1. **Install Libraries:**
+1. **Clone the Repository:**
+   - Clone this repository to your local machine using:
+     ```bash
+     git clone https://github.com/your-username/mp3-playback-program.git
+     ```
+
+2. **Navigate to the Project Directory:**
+   - Change your current directory to the project folder:
+     ```bash
+     cd mp3-playback-program
+     ```
+
+3. **Install Libraries:**
    - Ensure Python is installed and run:
      ```bash
      pip install -r requirements.txt
      ```
 
-2. **Prepare Python Script:**
+4. **Prepare Python Script:**
    - Copy the script to a `.py` file (e.g., `mp3_player.py`).
 
-3. **Download MP3 File:**
+5. **Download MP3 File:**
    - Place the desired MP3 file in the script's directory, named "sound.mp3".
 
-4. **Run the Script:**
+6. **Run the Script:**
    - Execute the script with `python mp3_player.py`.
 
 ## Task Scheduler Setup
